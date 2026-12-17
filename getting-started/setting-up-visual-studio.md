@@ -6,29 +6,18 @@ Although this video is outdated as it specifies how to set up a mod for Mod The 
 
 ## Setup
 
-Enable .NET 3.5 in your operating system by going to Control Panel > Programs and Features > Turn Windows Features on or off, and select ".NET Framework 3.5 (includes 2.0 and 3.0)"
-
-![](<../.gitbook/assets/image (59).png>)
-
-Install Visual Studio 2022 Community at [https://visualstudio.microsoft.com/downloads/ ](https://visualstudio.microsoft.com/downloads/)                                                         for your workloads, select “.NET desktop development” and “Game Development with Unity”&#x20;
-
-![](https://lh4.googleusercontent.com/4GsZca6mlZRMSFBtQCC5gfOjBUuWEw8bVcqP4cJ8FXXwluJmM2JAYm-WVzDPsA3dusUn32TQPQ67fRlCKk5ILWZ3I0oYnlbi3lS4jO5bgMQlAEH1UzgwLq1TdjL2ef2gYrBnubK9)
-
-&#x20;**For the individual components, choose these:**
-
-&#x20;![](https://lh3.googleusercontent.com/17JBUMufMrH4isAtbJpfsrKKw8RG5kz0PRYrmcEfDKgsUuQ0se5Usbg0kvEcJGI51yZl0OBLDCYKkBzH6EQVoxYMXKPuN37LT6vS0Cgnfns3pY_OpCZ5Ys4M8f9rhsthkOh3P6hr)\
-\
-Now install and launch Visual Studio. Again, a proper guide for it can be located in Kyle's video at the top of the page.
+Install the latest stable version of Visual Studio Community at [https://visualstudio.microsoft.com/downloads/ ](https://visualstudio.microsoft.com/downloads/)\
+for your workloads, you only need to select “.NET desktop development”. Under individual components select ".NET Framework 3.5 development tools." If it fail, for newer windows versions you may need to install net 3.5 from this site according to microsoft:  [https://dotnet.microsoft.com/en-us/download/dotnet-framework/net35-sp1](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net35-sp1)
 
 \
-Once that is done, go to this link ([https://github.com/SpecialAPI/BepInExExampleModItems](https://github.com/SpecialAPI/BepInExExampleModItems)), and download the files by clicking on the "Code" tab and pressing "Download ZIP".
+Once that is done, go to this link [https://github.com/ModTheGungeonAPI/BepInExExampleModItems](https://github.com/SpecialAPI/BepInExExampleModItems), and download the files by clicking on the "Code" tab and pressing "Download ZIP".
 
 <figure><img src="../.gitbook/assets/image (106).png" alt=""><figcaption></figcaption></figure>
 
 Once you have downloaded it, unzip the file and place the folder into your "repos" folder \
 **(Usually found at C:\Users\YourName\source\repos)**<br>
 
-Your file structure should now resemble something like this.\
+Your file structure should now resemble something like this:\
 Note that you can rename the folder your project files are in, it doesn't have to be \
 "BepInExExampleModItems-main"
 
@@ -65,9 +54,11 @@ Set your "package source" to "All".<br>
 
 <figure><img src="../.gitbook/assets/image (340).png" alt=""><figcaption></figcaption></figure>
 
+In the Installed tab, for EtG.Alexandria and EtG.ModTheGungeonAPI set version to latest stable, then hit update.
+
+<figure><img src="../.gitbook/assets/image (386).png" alt=""><figcaption></figcaption></figure>
+
 If you have everything done right, you should now have no errors.
-
-
 
 Now, go back to your module class.
 
@@ -122,7 +113,11 @@ From there, open the Debug folder. This folder will have a LOT of DLL files, so 
 
 <figure><img src="../.gitbook/assets/image (345).png" alt=""><figcaption></figcaption></figure>
 
-Copy this .dll to wherever your mod folder (**The one you made to put your mod's .dll in within the plugins folder**) and place the .dll into that folder. Since your mod uses Alexandria and MTGAPI as dependencies, make sure to download those **properly** as well. Now, run the game. (If you are using a mod manager make sure to run the game Modded.)
+Go to your \BepInEx\plugins folder and create a folder to put your .dll file into.&#x20;
+
+<figure><img src="../.gitbook/assets/image (384).png" alt=""><figcaption></figcaption></figure>
+
+Since your mod uses Alexandria and MTGAPI as dependencies, make sure to download those **properly** as well. Now, run the game. (If you are using a mod manager make sure to run the game Modded.)
 
 If you did everything right your mod should log the start-up message into the F2 console.
 
