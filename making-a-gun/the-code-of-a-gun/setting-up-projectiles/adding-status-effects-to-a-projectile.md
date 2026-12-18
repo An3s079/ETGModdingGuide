@@ -1,6 +1,6 @@
 # Adding status effects to a projectile
 
-### Difficulty: 1/10 <img src="../../.gitbook/assets/difficulty_1.png" alt="" data-size="line">&#x20;
+### Difficulty: 1/10 <img src="../../../.gitbook/assets/difficulty_1.png" alt="" data-size="line">&#x20;
 
 adding status effects to a projectile is extremely easy and all follow the same method, with the small exception of stun.\
 First, you get your projectile, then you set whether it applies an effect with a bool to true.\

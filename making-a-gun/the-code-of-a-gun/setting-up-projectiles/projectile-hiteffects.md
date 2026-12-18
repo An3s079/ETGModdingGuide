@@ -4,7 +4,7 @@ description: A quick guide for setting up projectile HitEffects.
 
 # Projectile HitEffects (Visual Effects)
 
-### Difficulty: 1/10 <img src="../../.gitbook/assets/difficulty_1.png" alt="" data-size="original">&#x20;
+### Difficulty: 1/10 <img src="../../../.gitbook/assets/difficulty_1.png" alt="" data-size="original">&#x20;
 
 A projectile's HitEffects are the visual effects that play upon a projectile impacting an object or wall. They can be changed or set as desired. The easiest way to set up HitEffects is to copy the vfx object from an existing gun in the vanilla game, though it is possible to assign your own custom vfx object if you know how to make one.
 

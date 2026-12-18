@@ -4,7 +4,7 @@ description: A simple explanation of how to add components to a projectile.
 
 # Adding Components To A Projectile
 
-### Difficulty: 1/10 <img src="../../.gitbook/assets/difficulty_1.png" alt="" data-size="original">&#x20;
+### Difficulty: 1/10 <img src="../../../.gitbook/assets/difficulty_1.png" alt="" data-size="original">&#x20;
 
 Components are the code through which a projectile can achieve many interesting effects that are simply not possible through modifying its stats alone. There is a multitude of base game components, and making custom components is also possible to achieve effects that the base game code alone cannot.
 

@@ -16,6 +16,8 @@
 * [Setting Sprites](sprites/setting-sprites.md)
 * [Loading Custom Sprites](sprites/loading-custom-sprites.md)
 * [Perpendicularity & Height Off Ground](sprites/perpendicularity-and-height-off-ground.md)
+* [Important Sprite Creation Information.](sprites/important-sprite-creation-information..md)
+* [Importing a Sprite To Visual Studios](sprites/importing-a-sprite-to-visual-studios.md)
 
 ## Items <a href="#making-mods-setup" id="making-mods-setup"></a>
 
@@ -27,16 +29,21 @@
 
 ## Weapons <a href="#making-a-gun" id="making-a-gun"></a>
 
-* [Creating A Gun](making-a-gun/making-the-gun/README.md)
-  * [Setting Up Gun Sprite Folders](making-a-gun/making-the-gun/setting-up-gun-sprite-folders.md)
-  * [Creating Gun Jsons/Jtk2ds](making-a-gun/making-the-gun/creating-gun-jsons/README.md)
-    * [Pixel Measurement Conversions](making-a-gun/making-the-gun/creating-gun-jsons/pixel-measurement-conversions.md)
-* [Setting Up Projectiles](making-a-gun/setting-up-projectiles/README.md)
-  * [Adding Components To A Projectile](making-a-gun/setting-up-projectiles/adding-components-to-a-projectile.md)
-  * [Projectile HitEffects (Visual Effects)](making-a-gun/setting-up-projectiles/projectile-hiteffects.md)
-  * [Adding status effects to a projectile](making-a-gun/setting-up-projectiles/adding-status-effects-to-a-projectile.md)
-* [Continuous Fire Animations](making-a-gun/continuous-fire-animations.md)
-* [Gun Ammo Types](making-a-gun/gun-ammo-types.md)
+* [The Code of a Gun](making-a-gun/the-code-of-a-gun/README.md)
+  * [Gun Flavour](making-a-gun/the-code-of-a-gun/gun-flavour.md)
+  * [Gun Stats and Projectile Modules](making-a-gun/the-code-of-a-gun/gun-stats-and-projectile-modules.md)
+  * [Projectiles](making-a-gun/the-code-of-a-gun/setting-up-projectiles/README.md)
+    * [Adding Components To A Projectile](making-a-gun/the-code-of-a-gun/setting-up-projectiles/adding-components-to-a-projectile.md)
+    * [Projectile HitEffects (Visual Effects)](making-a-gun/the-code-of-a-gun/setting-up-projectiles/projectile-hiteffects.md)
+    * [Adding status effects to a projectile](making-a-gun/the-code-of-a-gun/setting-up-projectiles/adding-status-effects-to-a-projectile.md)
+* [Gun Sprites](making-a-gun/gun-sprites/README.md)
+  * [Setting Up Gun Sprite Folders](making-a-gun/gun-sprites/setting-up-gun-sprite-folders.md)
+  * [Naming/Assigning Gun Sprites](making-a-gun/gun-sprites/naming-assigning-gun-sprites.md)
+  * [Creating Gun Jsons/Jtk2ds](making-a-gun/gun-sprites/creating-gun-jsons/README.md)
+    * [Pixel Measurement Conversions](making-a-gun/gun-sprites/creating-gun-jsons/pixel-measurement-conversions.md)
+* [Additional Functions and Documentation](making-a-gun/additional-functions-and-documentation/README.md)
+  * [Continuous Fire Animations](making-a-gun/additional-functions-and-documentation/continuous-fire-animations.md)
+  * [Gun Ammo Types](making-a-gun/additional-functions-and-documentation/gun-ammo-types.md)
 
 ## Custom Characters
 
@@ -82,11 +89,6 @@
 ## Shaders
 
 * [Creating Shaders](shaders/creating-shaders.md)
-
-## All things Spriting
-
-* [Important Sprite Creation Information.](all-things-spriting/important-sprite-creation-information..md)
-* [Importing a Sprite To Visual Studios](all-things-spriting/importing-a-sprite-to-visual-studios.md)
 
 ## Class Documentation <a href="#monobehaviour-documentation" id="monobehaviour-documentation"></a>
 

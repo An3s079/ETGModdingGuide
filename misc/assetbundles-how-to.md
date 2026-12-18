@@ -215,7 +215,7 @@ Once you have commited your collection, a new folder with the same name as your 
 The item in the **Green Square** is the material of your Sprite Collection. You can rename this as you please. \
 In your new generated Collection (marked below in blue), add your new material to the "Material" tab in your Collection. (Marked below in green)<br>
 
-<figure><img src="../.gitbook/assets/image (377).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (377) (1).png" alt=""><figcaption></figcaption></figure>
 
 \
 \
@@ -390,11 +390,11 @@ Attach points can be used to define positions on sprites that you can access thr
 \
 This example will be for use in guns, but you can use attachpoints for whatever you may need.
 
-<figure><img src="../.gitbook/assets/image (378).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (378) (1).png" alt=""><figcaption></figcaption></figure>
 
 Inside your sprite collection editor, there is an AttachPoint button. Press it to toggle AttachPoint mode.<br>
 
-<figure><img src="../.gitbook/assets/image (379).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (379) (1).png" alt=""><figcaption></figcaption></figure>
 
 Use the "Add AttachPoint" button and add these 4 attachpoints with SPECIFICALLY these names:\
 **- PrimaryHand**\

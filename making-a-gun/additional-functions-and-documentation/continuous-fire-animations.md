@@ -6,7 +6,7 @@ description: >-
 
 # Continuous Fire Animations
 
-### Difficulty: 1/10 <img src="../.gitbook/assets/difficulty_1.png" alt="" data-size="original">&#x20;
+### Difficulty: 1/10 <img src="../../.gitbook/assets/difficulty_1.png" alt="" data-size="original">&#x20;
 
 By default, the shoot animation of a gun will return to its idle frame when it is finished, even if the fire button is held down. However, this isn't always what is desired, particularly with certain automatic weapons where returning to the idle frame looks awkward.
 

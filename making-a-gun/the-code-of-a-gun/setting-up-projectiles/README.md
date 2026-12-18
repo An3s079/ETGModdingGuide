@@ -2,9 +2,9 @@
 description: An explanation of how to set up custom projectiles for a custom gun.
 ---
 
-# Setting Up Projectiles
+# Projectiles
 
-### Difficulty: 2/10 <img src="../../.gitbook/assets/difficulty_2.png" alt="" data-size="original">&#x20;
+### Difficulty: 2/10 <img src="../../../.gitbook/assets/difficulty_2.png" alt="" data-size="original">&#x20;
 
 ### &#x20;This guide will explain how to add and customize the projectiles of a custom gun.
 
@@ -104,9 +104,9 @@ While set to true, any breakable objects that the projectile impacts with will n
 
 The content in this section requires the use of the GunTools class. If you have not set up the GunTools class, you will not be able to use the following code.
 
-In order to set a custom sprite for a projectile, you first need to have set up the ProjectileCollection folder in your mod's 'sprites' folder. An explanation of how to do that can be found [here](../making-the-gun/setting-up-gun-sprite-folders.md).
+In order to set a custom sprite for a projectile, you first need to have set up the ProjectileCollection folder in your mod's 'sprites' folder. An explanation of how to do that can be found [here](../../gun-sprites/setting-up-gun-sprite-folders.md).
 
-First, you need to create your new sprite. Tips and advice for spriting can be found [here](../../all-things-spriting/important-sprite-creation-information..md).  Once your sprite is finished, export it as a file, and place that file inside of your mod's ProjectileCollection folder.
+First, you need to create your new sprite. Tips and advice for spriting can be found [here](../../../sprites/important-sprite-creation-information..md).  Once your sprite is finished, export it as a file, and place that file inside of your mod's ProjectileCollection folder.
 
 To change a projectile's sprite to a custom one, you can use the following code;
 

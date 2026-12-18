@@ -1,10 +1,10 @@
 # Gun Ammo Types
 
-### Difficulty: 1/10 <img src="../.gitbook/assets/difficulty_1.png" alt="" data-size="original">&#x20;
+### Difficulty: 1/10 <img src="../../.gitbook/assets/difficulty_1.png" alt="" data-size="original">&#x20;
 
 if you want to set the type of ammo clip your gun uses to something different than the usual default.
 
-<div align="left"><img src="../.gitbook/assets/image (127).png" alt=""></div>
+<div align="left"><img src="../../.gitbook/assets/image (127).png" alt=""></div>
 
 you can do it by setting your guns default module's ammo type to something else, like so
 
@@ -14,7 +14,7 @@ you can do it by setting your guns default module's ammo type to something else,
 
 for this beautiful result &#x20;
 
-![](<../.gitbook/assets/image (133).png>)
+![](<../../.gitbook/assets/image (133).png>)
 
 however the GameUIAmmoType.AmmoType enum is limit to only these 13 basic types: SMALL\_BULLET , MEDIUM\_BULLET , BEAM , GRENADE , SHOTGUN , SMALL\_BLASTER , MEDIUM\_BLASTER , NAIL , MUSKETBALL , ARROW , MAGIC , BLUE\_SHOTGUN , SKULL , FISH.
 
@@ -27,7 +27,7 @@ gun.DefaultModule.customAmmoType = "burning hand";
 
 to get this result.
 
-![](<../.gitbook/assets/image (85).png>)
+![](<../../.gitbook/assets/image (85).png>)
 
 a full list of all the different ammo types is in the "various lists of ids, sounds, etc" section.
 
