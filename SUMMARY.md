@@ -109,12 +109,9 @@
 ## TwitchAPI and poll system guide
 
 * [introduction and general functionality](twitchapi-and-poll-system-guide/introduction-and-general-functionality.md)
-
-***
-
-* [The GlobalChatDelegate and GlobalToggleStatusNotification events](the-globalchatdelegate-and-globaltogglestatusnotification-events.md)
-* [The poll system](the-poll-system.md)
-* [Example of simple mod that uses polls](example-of-simple-mod-that-uses-polls.md)
+* [The GlobalChatDelegate and GlobalToggleStatusNotification events](twitchapi-and-poll-system-guide/the-globalchatdelegate-and-globaltogglestatusnotification-events.md)
+* [The poll system](twitchapi-and-poll-system-guide/the-poll-system.md)
+* [Example of simple mod that uses polls](twitchapi-and-poll-system-guide/example-of-simple-mod-that-uses-polls.md)
 
 ## OFF TOPIC MEMES
 
