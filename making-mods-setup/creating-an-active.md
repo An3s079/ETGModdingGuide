@@ -73,7 +73,7 @@ Active items do not need drops.
 now, outside of your pickup and init, make a DoEffect method
 
 ```csharp
-  protected override void DoEffect(PlayerController user)
+  public override void DoEffect(PlayerController user)
   {
   
   }
@@ -89,7 +89,7 @@ so within our DoEffect, we want to first apply the damage, so we put this in the
 user.healthHaver.ApplyHealing(-0.5f);
 ```
 
-the first part is what healthHaver we want to apply the healing to (a healthHaver is anything that has health of course), then we specify what we want to do with that health, in this case, we want to ApplyHealing. Now then, you may be wondering, "I thought we were going to damage the player, now heal them", and you are correct, we are healing the player with a negative value and thus are actually taking away health. So the number within the parenthesis is the amount of healing that we want to apply, each fell heart equals 1, so to damage for half a heart we need to use -0.5. The number is meant to be a float, and at the moment it is reading it as a double, so we add an f at the end to tell the computer that our number is a float.
+the first part is what healthHaver we want to apply the healing to (a healthHaver is anything that has health of course), then we specify what we want to do with that health, in this case, we want to ApplyHealing. The number is negative to specify that we want to take away health, rather than add it. 'f' must be added at the end to pass the value as a float.
 
 Now we give the player 15 casings, this also goes in the DoEffect.
 
@@ -97,7 +97,7 @@ Now we give the player 15 casings, this also goes in the DoEffect.
 user.carriedConsumables.Currency += 15;
 ```
 
-user refers to the player, and we want to _add_ 15 casings, so we use += instead of =. Otherwise, it would just set the number of casings the player has to 15.
+user refers to the player, and we want to _add_ 15 casings, so we use += instead of =, which would just set the number of casings the player has to 15.
 
 Now, if we wanted to, we can take this one step further and disable this item if the player is at 1/2 a heart, so they don't accidentally kill themselves with it. We do this by creating a bool, CanBeUsed.
 
@@ -114,7 +114,7 @@ this returns if the player is above 0.5 health.
 so inside the DoEffect we now want to check if it can be used.
 
 ```csharp
-protected override void DoEffect(PlayerController user)
+public override void DoEffect(PlayerController user)
         {
             if (CanBeUsed(user))
             {
@@ -126,4 +126,4 @@ protected override void DoEffect(PlayerController user)
 
 
 
-now we need to go back into our module, and call `YourClassName.Init()`; of course, replace "YourClassName" with whatever the name of your items class was.
+now we need to go back into our module, and call `YourClassName.Init()`;. As alawys, replace "YourClassName" with whatever the name of your items class was.
